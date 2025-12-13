@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "043123d98002cc090707358e16ca466e",
+    "content-hash": "057501b7adc5c4d7bb9f9d1d76523aa1",
     "packages": [
         {
             "name": "graham-campbell/result-type",
@@ -67,6 +67,56 @@
                 }
             ],
             "time": "2024-07-20T21:45:45+00:00"
+        },
+        {
+            "name": "it-all/pageflow",
+            "version": "v0.53",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/it-all/pageflow.git",
+                "reference": "149acd3c2eb0f531793a912617be10646bb4e9dd"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/it-all/pageflow/zipball/149acd3c2eb0f531793a912617be10646bb4e9dd",
+                "reference": "149acd3c2eb0f531793a912617be10646bb4e9dd",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.1",
+                "phpmailer/phpmailer": "^7.0.0",
+                "vlucas/phpdotenv": "^5.6"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Pageflow\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0"
+            ],
+            "authors": [
+                {
+                    "name": "Greg Catalano",
+                    "email": "greg@it-all.com",
+                    "homepage": "https://it-all.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Pageflow initializes a PHP page controller app with important PHP settings, a custom error handler, optional PHPMailer access, optional PostGreSQL database connection (PHP pgsql extension required).",
+            "keywords": [
+                "framework",
+                "initializer",
+                "micro",
+                "php"
+            ],
+            "support": {
+                "issues": "https://github.com/it-all/pageflow/issues",
+                "source": "https://github.com/it-all/pageflow/tree/v0.53"
+            },
+            "time": "2025-12-12T13:55:55+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
@@ -568,9 +618,7 @@
     "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": {
-        "php": ">=7.1"
-    },
+    "platform": {},
     "platform-dev": {},
     "plugin-api-version": "2.6.0"
 }
