@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "057501b7adc5c4d7bb9f9d1d76523aa1",
+    "content-hash": "647b8480f872e088a2cd27e17daab110",
     "packages": [
         {
             "name": "graham-campbell/result-type",
@@ -70,16 +70,16 @@
         },
         {
             "name": "it-all/pageflow",
-            "version": "v0.53",
+            "version": "v0.55",
             "source": {
                 "type": "git",
                 "url": "https://github.com/it-all/pageflow.git",
-                "reference": "149acd3c2eb0f531793a912617be10646bb4e9dd"
+                "reference": "f6f37c82661dcf63c1f91884091754b4fb5ef1a9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/it-all/pageflow/zipball/149acd3c2eb0f531793a912617be10646bb4e9dd",
-                "reference": "149acd3c2eb0f531793a912617be10646bb4e9dd",
+                "url": "https://api.github.com/repos/it-all/pageflow/zipball/f6f37c82661dcf63c1f91884091754b4fb5ef1a9",
+                "reference": "f6f37c82661dcf63c1f91884091754b4fb5ef1a9",
                 "shasum": ""
             },
             "require": {
@@ -114,9 +114,9 @@
             ],
             "support": {
                 "issues": "https://github.com/it-all/pageflow/issues",
-                "source": "https://github.com/it-all/pageflow/tree/v0.53"
+                "source": "https://github.com/it-all/pageflow/tree/v0.55"
             },
-            "time": "2025-12-12T13:55:55+00:00"
+            "time": "2025-12-14T01:03:48+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
