@@ -1,0 +1,13 @@
+@import 'globalVars';
+body {
+    min-height: 100vh;
+    margin: 0;
+    line-height: 1.4;
+    font-size: 1rem;
+    font-family: CenturyGothic, Helvetica, Arial, sans-serif;
+    color: black;
+}
+body a {
+    color: $link-color;
+    text-decoration: none;
+}

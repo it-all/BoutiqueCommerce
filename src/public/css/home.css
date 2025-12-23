@@ -1,0 +1,457 @@
+*, input, :before, :after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  margin: 0 auto;
+}
+
+body {
+  min-height: 100vh;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6, li, dl, dt, blockquote {
+  overflow-wrap: break-word;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  line-height: 1.4;
+  font-size: 1rem;
+  font-family: CenturyGothic, Helvetica, Arial, sans-serif;
+  color: black;
+}
+
+body a {
+  color: #A63624;
+  text-decoration: none;
+}
+
+body {
+  display: grid;
+  grid-template-columns: minmax(10px, 1fr);
+  grid-template-rows: min-content auto auto;
+  grid-template-areas: "header" "main" "footer";
+}
+
+#logoRow {
+  width: 100%;
+  margin: 0 auto;
+  grid-area: header;
+  background-color: #373627;
+}
+
+#logoRowContainer {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0.3em 1em;
+  display: grid;
+  grid-template-columns: 2fr 5fr 2fr;
+}
+
+#navToggleLabel {
+  font-size: 2.5rem;
+}
+
+#logoRowJoin {
+  display: none;
+}
+
+#logoRowLogo {
+  justify-self: center;
+}
+
+#logoRowShopMinimal {
+  justify-self: end;
+  align-self: center;
+}
+
+#logoRowShop {
+  display: none;
+}
+
+#navBar {
+  display: none;
+}
+
+#navBar ul {
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+.navList {
+  list-style-type: none;
+  margin: 0;
+}
+
+.navList li a, .navList li a:visited, .navPopSubPop {
+  padding: 0.3rem;
+  font-family: Century Gothic, Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+}
+
+.navList li a:hover {
+  background-color: white;
+}
+
+#navPop {
+  display: none;
+  max-width: var(--max-width);
+  margin: 0;
+  padding: 0.4em 0;
+  background-color: #373627;
+  grid-column: span 3;
+  justify-self: start;
+}
+
+#navPop ul li {
+  color: #fff;
+  font-size: 1.3rem;
+  padding: 0.4em 0.3em 0.4em 2em;
+}
+
+#navPop ul li a, #navPop ul li a:visited {
+  color: #fff;
+}
+
+#navPop ul li a:hover {
+  color: #373627;
+  background-color: #fff;
+}
+
+.navToggle, #navPopShopToggle, #navPopServiceToggle, #navPopShopList, #navPopServiceList {
+  display: none;
+}
+
+.navToggle:checked ~ #navPop {
+  display: block;
+}
+
+.navPopLabel {
+  color: #fff;
+}
+
+#navToggleLabel:hover {
+  cursor: pointer;
+}
+
+#navPopShopToggle:checked ~ #navPopShopList {
+  display: block;
+}
+
+#navPopServiceToggle:checked ~ #navPopServiceList {
+  display: block;
+}
+
+#navPopShopToggleLabel:hover, #navPopServiceToggleLabel:hover {
+  cursor: pointer;
+  background-color: white;
+  color: #373627;
+}
+
+#navPopServiceEmail a {
+  text-transform: lowercase;
+}
+
+#searchLabel {
+  display: none;
+}
+
+.searchForm {
+  display: inline-grid;
+  grid-template-columns: [input] auto [button] auto;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.searchForm input {
+  border: 0.125rem solid grey;
+  background-color: #fff;
+  margin: 0 0.2em 0 0;
+  padding: 0.3em;
+  color: #373627;
+}
+
+.searchForm button {
+  margin: 0;
+  padding: 0;
+}
+
+.searchForm button:hover {
+  cursor: pointer;
+}
+
+.navPopMedia a img {
+  background-color: white;
+  display: inline;
+  margin-right: 0.5rem;
+}
+
+#navPopShopList li {
+  font-size: 1.1rem !important;
+}
+
+#navPopServiceList li {
+  font-size: 1rem !important;
+}
+
+main {
+  width: 100%;
+  background-color: white;
+  grid-area: main;
+}
+
+#footerBar {
+  max-height: 2.4rem;
+  width: 100%;
+  grid-area: footer;
+  background-color: #DCDCDB;
+  justify-self: center;
+}
+
+#footerBar ul {
+  max-width: 75rem;
+  display: flex;
+}
+
+#footerBar img {
+  display: inline;
+  border: 0;
+}
+
+#footerBar li a {
+  padding: 0.3rem;
+  color: #373627;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#footerBar li a:hover {
+  background-color: white;
+}
+
+.fImportant {
+  margin: 0 auto;
+}
+
+.fNormal {
+  display: none;
+}
+
+.hiddenInitially {
+  visibility: hidden;
+}
+
+#emailOfferModal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  width: 30rem;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 5px solid #373627;
+  background-color: white;
+}
+
+#emailOfferModal::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+}
+
+.modalBackdrop {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+@media only screen and (min-width: 560px) {
+  #logoRowShopMinimal {
+    display: none;
+  }
+  #logoRowShop {
+    display: block;
+    justify-self: end;
+    color: white;
+    font-size: 1.3em;
+    text-align: right;
+  }
+}
+@media only screen and (min-width: 780px) {
+  body {
+    grid-template-areas: "header" "nav" "main" "footer";
+    grid-template-rows: min-content 3rem auto auto;
+  }
+  #logoRowContainer {
+    padding: 0.3em 2em;
+  }
+  #logoRowContainer img {
+    display: inline;
+  }
+  #logoRow label {
+    display: none;
+  }
+  #logoRowJoin {
+    display: block;
+  }
+  #logoRowShopMinimal {
+    display: none;
+  }
+  #logoRowShop {
+    display: block;
+    justify-self: end;
+    color: white;
+    font-size: 1.3em;
+    text-align: right;
+  }
+  #navBar {
+    grid-area: nav;
+    display: block;
+    width: 100%;
+    background-color: #c97737;
+  }
+  .navList {
+    padding: 0 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+  }
+  .navList li a, .navList li a:visited {
+    color: #1e1e1b;
+    font-size: 0.9rem;
+  }
+  .navToggle:checked ~ #navPop {
+    display: none;
+  }
+  #footerBar ul {
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .fNormal {
+    display: block;
+  }
+  .fImportant {
+    margin: 0;
+  }
+  #footerBarSocialMedia {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: auto auto auto;
+  }
+}
+/* CSS Slider container */
+.imageshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Hide the images by default  */
+.sliderImage {
+  display: none;
+}
+
+/* Adding fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1s;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0.2;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Defining the dot styles */
+/* Setting a different style for hovering and active */
+main {
+  display: grid;
+  max-width: 75rem;
+  margin: 0 auto;
+  background-color: #DCDCDB;
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+  grid-template-areas: "slider" "news";
+}
+
+#sliderSection {
+  grid-area: slider;
+}
+
+aside {
+  grid-area: news;
+  max-width: 20rem;
+  background-color: #DCDCDB;
+  justify-self: center;
+}
+
+.newsBlock {
+  padding: 0.5rem;
+}
+
+#newsHeader {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #373627;
+  text-align: center;
+  margin: 0.3rem 0 0.1rem;
+  text-shadow: 3px 2px 1px rgba(150, 150, 150, 0.7);
+}
+
+#newsFooter {
+  text-align: right;
+  margin: 1rem;
+}
+#newsFooter a:hover {
+  background-color: #A63624;
+  color: white;
+}
+
+@media (min-width: 50rem) {
+  main {
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 100%;
+    grid-template-areas: "slider news";
+    column-gap: 0.5rem;
+  }
+  aside {
+    min-height: 100%;
+    height: 0;
+    overflow-y: auto;
+  }
+}
+
+/*# sourceMappingURL=home.css.map */

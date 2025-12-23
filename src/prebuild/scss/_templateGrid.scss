@@ -1,0 +1,295 @@
+@import 'globalVars';
+@import 'foundationNew';
+@import 'foundationAppFront';
+body {
+  display: grid;
+  grid-template-columns: minmax(10px, 1fr);
+  grid-template-rows: min-content auto auto;
+  grid-template-areas: 
+    'header'
+    'main'
+    'footer';
+}
+#logoRow {
+  width: 100%;
+  margin: 0 auto;
+  grid-area: header;
+  background-color: $brown-color;
+}
+#logoRowContainer {
+  max-width: $max-content-width;
+  margin: 0 auto;
+  padding: .3em 1em;
+  display: grid;
+  grid-template-columns: 2fr 5fr 2fr;
+}
+#navToggleLabel {
+  font-size: 2.5rem;
+}
+#logoRowJoin {
+    display: none;
+}
+#logoRowLogo {
+  justify-self: center;
+}
+#logoRowShopMinimal {
+  justify-self: end;
+  align-self: center;
+}
+#logoRowShop {
+  display: none;
+}
+#navBar {
+  display: none;
+}
+#navBar ul {
+  max-width: $max-content-width;
+  margin: 0 auto;
+}
+.navList {
+  list-style-type: none;
+  margin: 0;
+}
+.navList li a, .navList li a:visited, .navPopSubPop {
+  padding: .3rem;
+  font-family: Century Gothic,Arial,sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+}
+.navList li a:hover {
+  background-color: white;
+}
+#navPop {
+  display: none;
+  max-width: var(--max-width);
+  margin: 0;
+  padding: .4em 0;
+  background-color: #373627;
+  grid-column: span 3;
+  justify-self: start;
+}
+#navPop ul li {
+  color: #fff;
+  font-size: 1.3rem;
+  padding: .4em .3em .4em 2em;
+}
+#navPop ul li a, #navPop ul li a:visited {
+  color: #fff;
+}
+#navPop ul li a:hover {
+  color: #373627;
+  background-color: #fff;
+}
+.navToggle, #navPopShopToggle, #navPopServiceToggle, #navPopShopList, #navPopServiceList{
+  display: none;
+}
+.navToggle:checked ~ #navPop {
+  display: block;
+}
+.navPopLabel {
+  color: #fff;
+}
+#navToggleLabel:hover {
+  cursor: pointer;
+}
+#navPopShopToggle:checked ~ #navPopShopList {
+  display: block;
+}
+#navPopServiceToggle:checked ~ #navPopServiceList {
+  display: block;
+}
+#navPopShopToggleLabel:hover, #navPopServiceToggleLabel:hover {
+  cursor: pointer;
+  background-color: white;
+  color:#373627;
+}
+#navPopServiceEmail a {
+  text-transform: lowercase;
+}
+#searchLabel {
+  display: none;
+}
+.searchForm {
+  display: inline-grid;
+  grid-template-columns: [input] auto [button] auto;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+.searchForm input {
+  border: .125rem solid grey;
+  background-color: #fff;
+  margin: 0 .2em 0 0;
+  padding: .3em;
+  color: #373627;
+}
+.searchForm button {
+  margin: 0;
+  padding: 0;
+}
+.searchForm button:hover {
+  cursor: pointer;
+}
+.navPopMedia a img {
+  background-color: white;
+  display: inline;
+  margin-right: .5rem;
+}
+#navPopShopList li {
+  font-size: 1.1rem!important;
+}
+#navPopServiceList li {
+  font-size: 1rem!important;
+}
+main {
+  width: 100%;
+  background-color: white;
+  grid-area: main;
+}
+#footerBar {
+  max-height: 2.4rem;
+  width: 100%;
+  grid-area: footer;
+  background-color: #DCDCDB;
+  justify-self: center;
+}
+#footerBar ul {
+  max-width: $max-content-width;
+  display: flex;
+}
+#footerBar img {
+  display: inline;
+  border: 0;
+}
+#footerBar li a {
+  padding: .3rem;
+  color: #373627;
+  text-decoration: none;
+  font-size: .9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+#footerBar li a:hover {
+  background-color: white;
+}
+.fImportant {
+  margin: 0 auto;
+}
+.fNormal {
+  display: none;
+}
+.hiddenInitially {
+    visibility: hidden;
+}
+#emailOfferModal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    width: 30rem;
+    // top: 0;
+    // left: 0;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border: 5px solid #373627;
+    background-color: white;
+}
+#emailOfferModal::backdrop {
+      background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(2px);
+}
+.modalBackdrop {
+    display: none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    background-color:rgba(0,0,0,0.8);
+}
+
+@media only screen and (min-width: 560px) {
+  #logoRowShopMinimal {
+    display: none;
+  }
+  #logoRowShop {
+    display: block;
+    justify-self: end;
+    color: white;
+    font-size: 1.3em;
+    text-align: right;  
+  }
+}
+@media only screen and (min-width: 780px) {
+  body {
+    grid-template-areas: 
+    'header'
+    'nav'
+    'main'
+    'footer';
+    grid-template-rows:  min-content 3rem auto auto;
+  }
+  #logoRowContainer {
+    padding: .3em 2em;
+  }
+  #logoRowContainer img {
+    display: inline;
+  }
+  #logoRow label {
+    display: none;
+  }
+  #logoRowJoin {
+    display: block;
+  }
+  #logoRowShopMinimal {
+    display: none;
+  }
+  #logoRowShop {
+    display: block;
+    justify-self: end;
+    color: white;
+    font-size: 1.3em;
+    text-align: right;  
+  }
+  #navBar {
+    grid-area: nav;
+    display: block;
+    width: 100%;
+    background-color: #c97737;
+  }
+  .navList {
+    padding: 0 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+  }
+  .navList li a, .navList li a:visited {
+    color: #1e1e1b;
+    font-size: .9rem;
+  }
+  // in case screen is resized to large after toggling navPop on, this hides it
+  .navToggle:checked ~ #navPop {
+    display: none;
+  }
+  #footerBar ul {
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .fNormal {
+    display: block;
+  }
+  .fImportant {
+    margin: 0;
+  }
+  #footerBarSocialMedia {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: auto auto auto;
+  }
+}
