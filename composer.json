@@ -1,6 +1,6 @@
 {
     "require": {
-        "it-all/pageflow": "^0.55.0"
+        "it-all/pageflow": ">=0.7"
     },
     "autoload": {
         "psr-4": {

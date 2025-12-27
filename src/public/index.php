@@ -1,6 +1,12 @@
 <?php
 declare(strict_types=1);
 
+/**
+ * The public homepage
+ * see the following url for image slider tutorial
+ * https://cloudinary.com/guides/image-effects/how-to-use-html-css-and-javascript-to-make-an-image-slider#making-an-automatic-image-slider-with-navigation-buttons
+ */
+
 use BoutiqueCommerce\Domain\Cart;
 use BoutiqueCommerce\Templates\Template;
 
@@ -15,11 +21,6 @@ $cart = new Cart();
 $contact = null;
 $template = new Template($cart, $contact, $_ENV['SITE_NAME'], 'home.css');
 include '../Templates/top.php';
-
-/**
- * see the following url for image slider tutorial
- * https://cloudinary.com/guides/image-effects/how-to-use-html-css-and-javascript-to-make-an-image-slider#making-an-automatic-image-slider-with-navigation-buttons
- */
 ?>
 <main>
     <section id="sliderSection">
